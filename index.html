@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>🎓 Student Management System</h1>
+      <p>Manage Your Student Records Easily</p>
+    </header>
+
+    <div class="stats">
+      <div class="stat-card">
+        <h3 id="totalStudents">0</h3>
+        <p>Total Students</p>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <input id="name" type="text" placeholder="Student Name" required>
+        <input id="course" type="text" placeholder="Course" required>
+
+        <select id="year" required>
+          <option value="">Select Year</option>
+          <option value="1">1st Year</option>
+          <option value="2">2nd Year</option>
+          <option value="3">3rd Year</option>
+          <option value="4">4th Year</option>
+        </select>
+
+        <button type="submit" id="submitBtn">Add Student</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Student List</h2>
+      <input id="search" type="text" placeholder="Search by student name...">
+
+      <select id="filterCourse">
+        <option value="">All Courses</option>
+      </select>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Course</th>
+              <th>Year</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="studentList"></tbody>
+        </table>
+      </div>
+
+      <p id="emptyMessage">No students added yet.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
